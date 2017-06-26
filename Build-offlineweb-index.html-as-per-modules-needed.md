@@ -6,7 +6,7 @@ Any change to *index.html* should go in *indexer/htmls/\*.html* and running the 
 
 ```./indexer.sh```
 
-## To remove content reference:
+## To remove reference to content or content tile(s):
 
 ### e.g. to remove kalite
 
