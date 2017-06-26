@@ -6,6 +6,8 @@ Any change to *index.html* should go in *indexer/htmls/\*.html* and running the 
 
 ```./indexer.sh```
 
+## To remove content reference:
+
 ### e.g. to remove kalite
 
 ```mkdir notneeded```
@@ -39,4 +41,3 @@ For other content, remove from */srv/www/htdocs/mss/* such as
  lang_string - The language string that will be displayed. For example 'Gujarati' 
 
  Example: To add Gujarati documentation in addition to the default Enlgish, execute 'indexer.sh --docl10n gu Gujarati' 
-
