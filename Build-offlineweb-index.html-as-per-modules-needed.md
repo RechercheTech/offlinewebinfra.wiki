@@ -8,6 +8,8 @@ Any change to *index.html* should go in *indexer/htmls/\*.html* and running the 
 
 ## To remove reference to content or content tile(s):
 
+One may remove reference to content or a content tile that is not desired without actually removing the content itself.
+
 ### e.g. to remove kalite
 
 ```mkdir notneeded```
