@@ -1,7 +1,7 @@
 This is the recommended bundle template for content to be hosted at offlineweb:
 
 For example, bundle xyz should have the following in /home/mss/ on the install server - 
-* xyz.tar (or tar.xz for highly compressible bundle)
+* xyz.tar (or tar.xz for highly compressible bundle). The tar must be extracted at / (tar xf xyz.tar -C /)
 * 80-xyz.html (number decides where it turns up on index page, artwork used must also be in xyz.tar if not deployed via offlinewebinfra.tar.xz)
 * xyz.service(systemd service if the service needs auto start on boot)
 * xyz (a deployment script)
